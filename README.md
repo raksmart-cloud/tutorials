@@ -8,6 +8,7 @@ Step-by-step guides for getting the most out of your RAKsmart cloud servers, VPS
 
 | Date | Title 标题 | Tags |
 |---|---|---|
+| 2026-12-16 | [Git branching & conventional commits](2026-12-16-git-branching-and-conventional-commits.md) | git, workflow, developers |
 | 2026-12-15 | [First login & basic security hardening (SSH)](2026-12-15-ssh-first-login-and-hardening.md) | ssh, security, beginner |
 
 ## 🔗 Related 相关仓库
