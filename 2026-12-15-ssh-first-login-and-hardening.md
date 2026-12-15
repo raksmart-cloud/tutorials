@@ -46,7 +46,7 @@ sudo nano /etc/ssh/sshd_config
 
 Set these values:
 
-```
+```text
 PermitRootLogin no
 PasswordAuthentication no
 ```
