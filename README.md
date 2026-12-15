@@ -14,7 +14,7 @@ Step-by-step guides for getting the most out of your RAKsmart cloud servers, VPS
 ## 🔗 Related 相关仓库
 
 - [official](https://github.com/raksmart-cloud/official) — 产品动态与官方公告
-- **Website:** https://www.raksmart.com
+- **Website:** <https://www.raksmart.com>
 
 ---
 *Tutorials are tested on the OS versions noted in each post; commands may differ on other distributions. 报错请开 issue。*
