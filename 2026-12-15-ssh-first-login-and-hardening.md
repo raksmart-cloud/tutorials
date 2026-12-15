@@ -1,6 +1,8 @@
 # First Login & Basic Security Hardening (SSH) 初次登录与基础安全加固
 
-**Tested on:** Ubuntu 22.04 / Debian 12 · **Difficulty:** beginner · **Time:** ~15 min
+**Applies to:** Ubuntu / Debian（apt 系）为主，RHEL 系差异已标注 · **Difficulty:** beginner · **Time:** ~15 min
+
+> 说明：本篇为标准做法整理，发布前未在 RAKsmart 实例上实测；欢迎按你的系统版本开 issue 反馈差异。
 
 ## 1. Connect for the first time 首次连接
 
@@ -52,8 +54,8 @@ PasswordAuthentication no
 Then restart:
 
 ```bash
-sudo systemctl restart ssh        # Debian 12 / Ubuntu 22.10+
-sudo systemctl restart sshd       # 其他大部分系统
+sudo systemctl restart ssh        # Ubuntu / Debian 全系（服务名是 ssh）
+sudo systemctl restart sshd       # CentOS / AlmaLinux / Rocky（服务名是 sshd）
 ```
 
 ⚠️ **Keep your current SSH session open** while testing the new one — if settings are wrong you can still fix them. 修改后保持旧会话不断开，另开新会话测试，防止把自己锁在外面。
