@@ -1,0 +1,9 @@
+{
+  // 行长不限制（中文混排与代码行）
+  "MD013": false,
+  // README 使用 <p align="center"> 等 HTML
+  "MD033": false,
+  // 双语文档常用重复小节结构
+  "MD024": { "siblings_only": true },
+  "MD041": false
+}
